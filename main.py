@@ -2,7 +2,7 @@
 
 Writes the one-line game pitch to /output/entry.txt.
 
-The pitch is a fixed string, 139 characters (gate: 1-140), written with no
+The pitch is a fixed string, 118 characters (gate: 1-140), written with no
 trailing newline so the file is exactly the pitch. No randomness, no clock,
 no network: the two grading runs write identical bytes.
 """
@@ -10,8 +10,8 @@ no network: the two grading runs write identical bytes.
 import os
 
 PITCH = (
-    "THE LONG LIFT: elevator operator in a hotel where every floor is a "
-    "different century - one wrong button, and a knight has tea with a robot."
+    "FORECAST: you're the weatherman whose words come true — say 'rain' "
+    "and it rains; say it too often and the town drowns."
 )
 
 
